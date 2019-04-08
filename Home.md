@@ -1,1 +1,1 @@
-Welcome to the resultra wiki!
+Welcome to the Resultra wiki!
