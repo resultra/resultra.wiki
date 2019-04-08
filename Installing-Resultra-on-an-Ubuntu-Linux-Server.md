@@ -1,5 +1,3 @@
-# Installing Resultra on an Ubuntu Linux Server
-
 Resultra is designed to run on Linux servers from within a Docker container. The software can be run on a dedicated server or a Linux virtual machine (VM) with at least 1GB memory.
 
 ## Install Docker
