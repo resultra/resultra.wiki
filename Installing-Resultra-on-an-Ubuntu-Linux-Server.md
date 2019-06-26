@@ -106,7 +106,7 @@ The setup program will prompt for configuration information needed to setup the 
 
 Once setup is complete, Resultra is launched using the `docker-compose` command. This will launch both the Resultra application and database servers.
 
-	sudo docker-compose /usr/local/resultra/dockerImage/docker-compose.yml up -d
+	sudo docker-compose --file /usr/local/resultra/dockerImage/docker-compose.yml up -d
 
 The first time `docker-compose` is run, some initialization of the Docker containers will occur, and it may take a couple minutes to first launch the application. Since the application was launched in the background using the `-d` option, the application will be restarted if the server reboots.
 
